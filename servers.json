@@ -1,7 +1,7 @@
 {
   "servers": [
     {
-      "name": "AZKABAN CHERNO",
+      "name": "[UA|EU] Azkaban Cherno | PvP | Map | Loot +",
       "ip": "176.31.225.67",
       "port": 2302,
       "mods": [
@@ -13,7 +13,7 @@
       ]
     },
     {
-      "name": "AZKABAN DEATHMATCH",
+      "name": "[UA|EU] Azkaban Cherno_Deathmatch",
       "ip": "51.75.147.54",
       "port": 2502,
       "mods": [
